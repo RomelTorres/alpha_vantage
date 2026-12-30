@@ -107,9 +107,6 @@ class ForeignExchange(av):
                 For example: from_symbol=EUR or from_symbol=USD.
             to_symbol: The destination currency for the exchange rate.
                 For example: to_symbol=USD or to_symbol=JPY.
-            interval:  time interval between two conscutive values,
-                supported values are '1min', '5min', '15min', '30min', '60min'
-                (default '15min')
             outputsize:  The size of the call, supported values are
                 'compact' and 'full; the first returns the last 100 points in the
                 data series, and 'full' returns the full-length monthly times
