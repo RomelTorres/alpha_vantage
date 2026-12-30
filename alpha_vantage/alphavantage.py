@@ -31,8 +31,6 @@ class AlphaVantage(object):
 
         Keyword Arguments:
             key:  Alpha Vantage api key
-            retries:  Maximum amount of retries in case of faulty connection or
-                server not able to answer the call.
             treat_info_as_error: Treat information from the api as errors
             output_format:  Either 'json', 'pandas' os 'csv'
             indexing_type: Either 'date' to use the default date string given
